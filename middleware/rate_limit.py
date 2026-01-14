@@ -5,7 +5,7 @@ from fastapi.responses import JSONResponse
 
 # In memory token store
 TENANT_TOKENS = {}
-MAX_TOKENS = 5
+MAX_TOKENS = 50
 WINDOW_SECONDS = 60
 
 class TokenRateLimitMiddleware(BaseHTTPMiddleware):
